@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="api-test-data-doctor social preview">
+  <rect width="1280" height="640" fill="#1e1b4b"/>
+  <rect x="86" y="86" width="1108" height="468" rx="36" fill="#020617" stroke="#c4b5fd" stroke-width="4"/>
+  <text x="140" y="210" fill="#f5f3ff" font-family="ui-monospace, Menlo, monospace" font-size="62" font-weight="700">api-test-data-doctor</text>
+  <text x="140" y="295" fill="#ddd6fe" font-family="system-ui" font-size="34">Make API test fixtures repeatable and safe.</text>
+  <text x="140" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">seed • reset • isolation • cleanup • CI</text>
+  <rect x="140" y="430" width="455" height="62" rx="14" fill="#c4b5fd"/>
+  <text x="165" y="471" fill="#1e1b4b" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700">npx api-test-data-doctor</text>
+</svg>
